@@ -20,8 +20,11 @@ The project was realised using an **Arduino Uno** but literally it can work with
 
 [[/fig/mq2.jpg| Isometric photograph of the MQ2 Gas Sensor.]]
 
-The sensor can be used as a gas leakage detector. Its fast response time and its quality to sense numerous types of gases makes it suitable for this application.
-It is able to sense:
+> The Grove - Gas Sensor(MQ2) module is useful for gas leakage detection (home and industry). 
+> Due to its high sensitivity and fast response time, measurement can be taken as soon as possible. 
+> The sensitivity of the sensor can be adjusted by potentiometer.
+
+It is suitable to sense:
 1. LPG
 2. Butane
 3. Propane
@@ -29,3 +32,17 @@ It is able to sense:
 5. Alcohol
 6. Hydrogen
 7. Smoke 
+
+Reference and further information about the sensor:  
+      
+[Order the sensor here](http://wiki.seeedstudio.com/Grove-Gas_Sensor-MQ2/).       
+[Download the MQ2 Datasheet here](/file/MQ2.pdf "MQ2 Dataheet").      
+
+~~Be aware - Before using the sensor for precision measurements you should calibrate it!~~
+
+## Schematic diagram
+
+Here is the wiring diagram of the project, which was created in a freeware programme called [Fritzing](http://fritzing.org/home/)
+
+[[/fig/schema.png| Schematic diagram of the project.]]
+
