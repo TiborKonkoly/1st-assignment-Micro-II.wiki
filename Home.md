@@ -18,7 +18,7 @@ The project was realised using an **Arduino Uno** but literally it can work with
 
 # The MQ2 Gas Sensor
 
-[[/fig/mq2.jpg| Isometric photograph of the MQ2 Gas Sensor.]]
+[[/fig/mq2.jpeg| Isometric photograph of the MQ2 Gas Sensor.]]
 
 > The Grove - Gas Sensor(MQ2) module is useful for gas leakage detection (home and industry). 
 > Due to its high sensitivity and fast response time, measurement can be taken as soon as possible. 
