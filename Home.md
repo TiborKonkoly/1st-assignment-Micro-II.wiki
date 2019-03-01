@@ -97,5 +97,5 @@ You can find the whole code [here](https://github.com/TiborKonkoly/1st-assignmen
 |  D1                | LED           |     | 1    | 5mm, red color            |
 |  D2                | LED           |     | 1    | 5mm, yellow color            |
 |  D3                | LED           |     | 1    | 5mm, green color            |
-|   Buzzer           |               |      | 1    | any active buzzer is suitable which generates sound |
+|   Buzzer           |               |      | 1    | active buzzer [example] (https://techfun.sk/produkt/aktivny-buzzer/) |
 | LCD display    |                  |       | 1    | 16pins  and 2 rows, [example](https://techfun.sk/produkt/display-lcd-16x2-tmavomodre-podsvietenie/) | 
