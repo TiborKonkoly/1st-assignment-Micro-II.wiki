@@ -6,5 +6,12 @@ This project was realised within an assignment at the Slovek University of Techn
 
 ### Working principle
 
-The project was realised using an **Arduino Uno** but it can work with any type of Arduino board. The heart of the circuit is an *MQ2 Gas Sensor* which measures the amount of harmful gases in the air. 
- 
+The project was realised using an **Arduino Uno** but literally it can work with any type of Arduino board. The heart of the circuit is an *MQ2 Gas Sensor* which measures the amount of harmful gases in the air. The amount of gas is provided in analog values and also in percents too. These values are visualised on an LCD display too. The display makes the whole circuit more user friendly.
+
+ The circuit has three pre set thresholds: 
+* at 20% a green LED switches on 
+   * its purpose is to warn the user that some harmful gases are present 
+* at 30% a yellow LED switches on 
+   * its purpose is to warn the user thet the amount of harmful gases in the air is increasing
+* at 40% a red LED and a buzzer switches on 
+   * this visual and sound signal warns the user that the amount of harmful gases in the air is dangerous 
