@@ -36,8 +36,7 @@ It is suitable to sense:
 Reference and further information about the sensor:  
       
 [Order the sensor here](http://wiki.seeedstudio.com/Grove-Gas_Sensor-MQ2/).       
-[Download the MQ2 Datasheet here](/file/MQ2.pdf "MQ2 Dataheet").      
-[here](https://github.com/TiborKonkoly/1st-assignment-Micro-II/wiki/file/MQ2.pdf).      
+[Download the MQ2 Datasheet here](https://github.com/TiborKonkoly/1st-assignment-Micro-II/wiki/file/MQ2.pdf).      
 
 ~~Be aware - Before using the sensor for precision measurements you should calibrate it!~~
 
@@ -85,3 +84,18 @@ if(hodnota_plynu_analog >= 205){     // pri koncentraci 20% a viac sa zapne zele
    else{digitalWrite (5,LOW);}
 ```
 You can find the whole code [here](https://github.com/TiborKonkoly/1st-assignment-Micro-II/blob/master/MQ2_gas_sensor.ino)
+
+# Table of required components
+
+|Part              | Name             | Value | PCS  | Note                       |
+|------------------|------------------|-------|------|----------------------------|
+| Arduino UNO Rev3 |                  |       | 1    |  Or any other Arduino board  |
+| R1               | Resistor         | 220 Ohm  | 1    |                         |
+| R2               | Resistor         | 220 Ohm  | 1    |                         |
+| R3               | Resistor         | 220 Ohm  | 1    |                         |
+| POT              | Potentiometer    | 10 k  | 1    |                              |
+|  D1                | LED           |     | 1    | 5mm, red color            |
+|  D2                | LED           |     | 1    | 5mm, yellow color            |
+|  D3                | LED           |     | 1    | 5mm, green color            |
+|   Buzzer           |               |      | 1    | any active buzzer is suitable which generates sound |
+| LCD display    |                  |       | 1    | 16pins  and 2 rows, [example](https://techfun.sk/produkt/display-lcd-16x2-tmavomodre-podsvietenie/) | 
