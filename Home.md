@@ -15,3 +15,17 @@ The project was realised using an **Arduino Uno** but literally it can work with
    * its purpose is to warn the user thet the amount of harmful gases in the air is increasing
 * at 40% a red LED and a buzzer switches on 
    * this visual and sound signal warns the user that the amount of harmful gases in the air is dangerous 
+
+## The MQ2 Gas Sensor
+
+[[/fig/mq2.jpg|Isometric photograph of the MQ2 Gas Sensor.]]
+
+The sensor can be used as a gas leakage detector. Its fast response time and its quality to sense numerous types of gases makes it suitable for this application.
+It is able to sense:
+1. LPG
+2. Butane
+3. Propane
+4. Methane
+5. Alcohol
+6. Hydrogen
+7. Smoke 
