@@ -16,7 +16,7 @@ The project was realised using an **Arduino Uno** but literally it can work with
 * at 40% a red LED and a buzzer switches on 
    * this visual and sound signal warns the user that the amount of harmful gases in the air is dangerous 
 
-## The MQ2 Gas Sensor
+# The MQ2 Gas Sensor
 
 [[/fig/mq2.jpg| Isometric photograph of the MQ2 Gas Sensor.]]
 
@@ -40,9 +40,47 @@ Reference and further information about the sensor:
 
 ~~Be aware - Before using the sensor for precision measurements you should calibrate it!~~
 
-## Schematic diagram
+# Schematic diagram
 
 Here is the wiring diagram of the project, which was created in a freeware programme called [Fritzing](http://fritzing.org/home/)
 
 [[/fig/schema.png| Schematic diagram of the project.]]
 
+# Source code
+
+In this section some parts of the source code will be described.  
+
+  
+Initializing the LCD display:   
+```
+#include <LiquidCrystal.h>             // zadefinovanie kniznice pre lcd display
+LiquidCrystal lcd(2, 3, 11, 10, 9, 8); // inicializacia pinov pre lcd display
+```
+
+
+
+The void setup(){} part of the code:        
+```
+void setup() {
+  lcd.begin(16, 2);                   // nastavim si lcd display- 16 stlpcov a 2 riadky
+  Serial.begin(9600);                 // nastavenie rychlosti seriovej komunikacie
+  pinMode(digital, INPUT);           // zadefinovanie pinov ako vstup
+  pinMode(analog, INPUT);
+  pinMode(5,OUTPUT);
+  pinMode(6,OUTPUT);
+  pinMode(7,OUTPUT);
+  pinMode(12,OUTPUT);
+}
+```
+Converting analog values into percents:    
+```
+percenta=map(hodnota_plynu_analog, 0, 1023, 0, 100);  // prepocet z analog na %
+```
+
+Defining thresholds:  
+```
+if(hodnota_plynu_analog >= 205){     // pri koncentraci 20% a viac sa zapne zelena dida
+    digitalWrite(5,HIGH);}
+   else{digitalWrite (5,LOW);}
+```
+You can find the whole code [here](https://github.com/TiborKonkoly/1st-assignment-Micro-II/blob/master/MQ2_gas_sensor.ino)
