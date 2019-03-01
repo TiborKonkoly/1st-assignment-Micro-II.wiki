@@ -19,7 +19,6 @@ The project was realised using an **Arduino Uno** but literally it can work with
 ## The MQ2 Gas Sensor
 
 [[/fig/mq2.jpg| Isometric photograph of the MQ2 Gas Sensor.]]
-[[/fig/Moto1.jpg| The Motoshield.]]
 
 The sensor can be used as a gas leakage detector. Its fast response time and its quality to sense numerous types of gases makes it suitable for this application.
 It is able to sense:
