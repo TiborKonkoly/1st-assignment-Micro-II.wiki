@@ -36,8 +36,8 @@ It is suitable to sense:
 Reference and further information about the sensor:  
       
 [Order the sensor here](http://wiki.seeedstudio.com/Grove-Gas_Sensor-MQ2/).       
-[Download the MQ2 Datasheet here](/file/MQ2.pdf "MQ2 Dataheet").
-[here](https://github.com/gergelytakacs/AutomationShield/wiki/file/MQ2.pdf).      
+[Download the MQ2 Datasheet here](/file/MQ2.pdf "MQ2 Dataheet").      
+[here](https://github.com/TiborKonkoly/1st-assignment-Micro-II/wiki/file/MQ2.pdf).      
 
 ~~Be aware - Before using the sensor for precision measurements you should calibrate it!~~
 
